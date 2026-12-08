@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "775215369210",
+    "project_id": "mini-resources",
+    "storage_bucket": "mini-resources.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775215369210:android:cbc3d52ed86255e955f243",
+        "android_client_info": {
+          "package_name": "com.studentutilityhub.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAClEu-pQj_wixF5GvttO97sIazQNptgEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
